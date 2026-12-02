@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:07:58.551081+00:00",
+  "updated": "2026-12-02T10:07:22.912831+00:00",
   "season": 2026,
   "super_bowl": {
     "scheduled": false,
@@ -690,14 +690,14 @@
               "projected": 42.69
             },
             {
-              "name": "Giants D/ST",
+              "name": "Buccaneers D/ST",
               "position": "D/ST",
-              "pro_team": "NYG",
+              "pro_team": "TB",
               "slot": "D/ST",
               "injury_status": "NORMAL",
               "acquisition": "ADD",
-              "points": 67.0,
-              "projected": 30.51
+              "points": 88.0,
+              "projected": 33.39
             }
           ]
         },
@@ -836,16 +836,6 @@
               "projected": 59.49
             },
             {
-              "name": "Bills D/ST",
-              "position": "D/ST",
-              "pro_team": "BUF",
-              "slot": "BE",
-              "injury_status": "NORMAL",
-              "acquisition": "ADD",
-              "points": 67.0,
-              "projected": 42.01
-            },
-            {
               "name": "Kimani Vidal",
               "position": "RB",
               "pro_team": "LAC",
@@ -864,6 +854,16 @@
               "acquisition": "ADD",
               "points": 73.2,
               "projected": 35.93
+            },
+            {
+              "name": "Sam Darnold",
+              "position": "QB",
+              "pro_team": "SEA",
+              "slot": "BE",
+              "injury_status": "ACTIVE",
+              "acquisition": "ADD",
+              "points": 107.36,
+              "projected": 80.44
             }
           ]
         },
@@ -1694,6 +1694,16 @@
               "acquisition": "ADD",
               "points": 58.0,
               "projected": 35.83
+            },
+            {
+              "name": "Samaje Perine",
+              "position": "RB",
+              "pro_team": "CIN",
+              "slot": "BE",
+              "injury_status": "ACTIVE",
+              "acquisition": "ADD",
+              "points": 70.9,
+              "projected": 50.97
             }
           ]
         },
@@ -2991,16 +3001,6 @@
               "projected": 42.14
             },
             {
-              "name": "Omar Cooper Jr.",
-              "position": "WR",
-              "pro_team": "NYJ",
-              "slot": "BE",
-              "injury_status": "OUT",
-              "acquisition": "ADD",
-              "points": 52.6,
-              "projected": 32.81
-            },
-            {
               "name": "Tyler Bass",
               "position": "K",
               "pro_team": "BUF",
@@ -3039,6 +3039,16 @@
               "acquisition": "ADD",
               "points": 67.0,
               "projected": 30.51
+            },
+            {
+              "name": "Josh Cameron",
+              "position": "WR",
+              "pro_team": "JAX",
+              "slot": "BE",
+              "injury_status": "ACTIVE",
+              "acquisition": "ADD",
+              "points": 57.2,
+              "projected": 34.96
             }
           ]
         },
@@ -3273,26 +3283,6 @@
               "projected": 74.06
             },
             {
-              "name": "Matthew Stafford",
-              "position": "QB",
-              "pro_team": "LAR",
-              "slot": "BE",
-              "injury_status": "ACTIVE",
-              "acquisition": "DRAFT",
-              "points": 166.22,
-              "projected": 79.75
-            },
-            {
-              "name": "Juwan Johnson",
-              "position": "TE",
-              "pro_team": "NO",
-              "slot": "BE",
-              "injury_status": "QUESTIONABLE",
-              "acquisition": "DRAFT",
-              "points": 68.7,
-              "projected": 23.77
-            },
-            {
               "name": "Vikings D/ST",
               "position": "D/ST",
               "pro_team": "MIN",
@@ -3361,6 +3351,26 @@
               "acquisition": "ADD",
               "points": 95.0,
               "projected": 52.68
+            },
+            {
+              "name": "Tucker Kraft",
+              "position": "TE",
+              "pro_team": "GB",
+              "slot": "BE",
+              "injury_status": "ACTIVE",
+              "acquisition": "ADD",
+              "points": 76.7,
+              "projected": 44.46
+            },
+            {
+              "name": "Cam Ward",
+              "position": "QB",
+              "pro_team": "TEN",
+              "slot": "BE",
+              "injury_status": "ACTIVE",
+              "acquisition": "ADD",
+              "points": 166.3,
+              "projected": 94.77
             }
           ]
         },
@@ -3655,16 +3665,6 @@
               "projected": 56.94
             },
             {
-              "name": "DeMario Douglas",
-              "position": "WR",
-              "pro_team": "NE",
-              "slot": "BE",
-              "injury_status": "ACTIVE",
-              "acquisition": "ADD",
-              "points": 84.8,
-              "projected": 39.44
-            },
-            {
               "name": "Jaylen Warren",
               "position": "RB",
               "pro_team": "PIT",
@@ -3693,6 +3693,16 @@
               "acquisition": "ADD",
               "points": 69.0,
               "projected": 26.06
+            },
+            {
+              "name": "Malachi Fields",
+              "position": "WR",
+              "pro_team": "NYG",
+              "slot": "BE",
+              "injury_status": "ACTIVE",
+              "acquisition": "ADD",
+              "points": 77.5,
+              "projected": 51.19
             }
           ]
         },
