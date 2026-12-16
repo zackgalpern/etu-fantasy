@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:58:20.943125+00:00",
+  "updated": "2026-12-16T05:34:25.856741+00:00",
   "season": 2026,
   "super_bowl": {
     "scheduled": false,
@@ -252,7 +252,7 @@
               "position": "RB",
               "pro_team": "CHI",
               "slot": "RB",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 181.9,
               "projected": 52.1
@@ -1992,7 +1992,7 @@
               "position": "TE",
               "pro_team": "PHI",
               "slot": "BE",
-              "injury_status": "DOUBTFUL",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 64.2,
               "projected": 22.09
@@ -3597,7 +3597,7 @@
               "position": "TE",
               "pro_team": "PHI",
               "slot": "BE",
-              "injury_status": "DOUBTFUL",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 64.2,
               "projected": 22.09
@@ -4583,7 +4583,7 @@
               "position": "RB",
               "pro_team": "CHI",
               "slot": "BE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 181.9,
               "projected": 52.1
