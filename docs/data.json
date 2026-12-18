@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:39:17.805862+00:00",
+  "updated": "2026-12-18T17:23:34.316292+00:00",
   "season": 2026,
   "super_bowl": {
     "scheduled": false,
@@ -79,14 +79,14 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 111.0,
-              "projected": 44.56
+              "projected": 44.58
             },
             {
               "name": "Rhamondre Stevenson",
               "position": "RB",
               "pro_team": "NE",
               "slot": "RB",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 160.8,
               "projected": 55.15
@@ -99,14 +99,14 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 105.9,
-              "projected": 32.62
+              "projected": 32.6
             },
             {
               "name": "Trevor Lawrence",
               "position": "QB",
               "pro_team": "JAX",
               "slot": "QB",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "acquisition": "DRAFT",
               "points": 220.88,
               "projected": 71.87
@@ -136,7 +136,7 @@
               "position": "WR",
               "pro_team": "MIA",
               "slot": "BE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 90.0,
               "projected": 36.63
@@ -179,7 +179,7 @@
               "injury_status": "NORMAL",
               "acquisition": "ADD",
               "points": 94.0,
-              "projected": 19.81
+              "projected": 19.78
             },
             {
               "name": "Sione Vaki",
@@ -189,7 +189,7 @@
               "injury_status": "QUESTIONABLE",
               "acquisition": "ADD",
               "points": 43.3,
-              "projected": 9.97
+              "projected": 7.76
             }
           ]
         },
@@ -215,7 +215,7 @@
               "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 325.4,
-              "projected": 90.0
+              "projected": 89.96
             },
             {
               "name": "Nico Collins",
@@ -235,7 +235,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 174.5,
-              "projected": 51.09
+              "projected": 51.1
             },
             {
               "name": "Davante Adams",
@@ -274,7 +274,7 @@
               "slot": "TE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 157.9,
+              "points": 169.7,
               "projected": 46.45
             },
             {
@@ -295,17 +295,17 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 24.0,
-              "projected": 19.27
+              "projected": 19.28
             },
             {
               "name": "Patrick Mahomes",
               "position": "QB",
               "pro_team": "KC",
               "slot": "BE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 236.64,
-              "projected": 73.93
+              "projected": 73.92
             },
             {
               "name": "Bo Nix",
@@ -315,7 +315,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 183.34,
-              "projected": 67.32
+              "projected": 67.31
             },
             {
               "name": "Tyler Shough",
@@ -411,7 +411,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 158.4,
-              "projected": 43.96
+              "projected": 43.95
             },
             {
               "name": "Harold Fannin Jr.",
@@ -421,7 +421,7 @@
               "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 126.4,
-              "projected": 36.71
+              "projected": 38.16
             },
             {
               "name": "Alec Pierce",
@@ -451,7 +451,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 96.9,
-              "projected": 25.45
+              "projected": 25.46
             },
             {
               "name": "Baker Mayfield",
@@ -556,7 +556,7 @@
               "slot": "RB",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 257.2,
+              "points": 281.9,
               "projected": 76.48
             },
             {
@@ -577,17 +577,17 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 114.1,
-              "projected": 48.75
+              "projected": 49.47
             },
             {
               "name": "Quinshon Judkins",
               "position": "RB",
               "pro_team": "CLE",
-              "slot": "RB",
+              "slot": "BE",
               "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 112.7,
-              "projected": 50.62
+              "projected": 37.43
             },
             {
               "name": "Rome Odunze",
@@ -603,10 +603,10 @@
               "name": "Mike Evans",
               "position": "WR",
               "pro_team": "SF",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
-              "points": 110.0,
+              "points": 123.1,
               "projected": 47.97
             },
             {
@@ -654,7 +654,7 @@
               "position": "WR",
               "pro_team": "NE",
               "slot": "BE",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "ADD",
               "points": 101.5,
               "projected": 26.4
@@ -663,7 +663,7 @@
               "name": "Jonah Coleman",
               "position": "RB",
               "pro_team": "DEN",
-              "slot": "RB/WR/TE",
+              "slot": "RB",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 126.7,
@@ -674,7 +674,7 @@
               "position": "WR",
               "pro_team": "NYJ",
               "slot": "BE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 72.5,
               "projected": 32.21
@@ -687,7 +687,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 62.0,
-              "projected": 51.86
+              "projected": 51.87
             },
             {
               "name": "Browns D/ST",
@@ -743,14 +743,14 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 98.3,
-              "projected": 38.45
+              "projected": 38.51
             },
             {
               "name": "Kyren Williams",
               "position": "RB",
               "pro_team": "LAR",
               "slot": "RB",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 165.3,
               "projected": 39.37
@@ -762,15 +762,15 @@
               "slot": "WR",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 95.3,
-              "projected": 40.87
+              "points": 98.1,
+              "projected": 40.71
             },
             {
               "name": "Joe Burrow",
               "position": "QB",
               "pro_team": "CIN",
               "slot": "QB",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 296.26,
               "projected": 82.53
@@ -799,7 +799,7 @@
               "name": "Tucker Kraft",
               "position": "TE",
               "pro_team": "GB",
-              "slot": "TE",
+              "slot": "BE",
               "injury_status": "INJURY_RESERVE",
               "acquisition": "DRAFT",
               "points": 86.1,
@@ -813,7 +813,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 79.9,
-              "projected": 22.97
+              "projected": 23.41
             },
             {
               "name": "Jacory Croskey-Merritt",
@@ -859,7 +859,7 @@
               "name": "Dalton Schultz",
               "position": "TE",
               "pro_team": "HOU",
-              "slot": "BE",
+              "slot": "TE",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 78.8,
@@ -873,7 +873,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 143.0,
-              "projected": 54.79
+              "projected": 54.76
             }
           ]
         },
@@ -905,17 +905,17 @@
               "name": "Omarion Hampton",
               "position": "RB",
               "pro_team": "LAC",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 125.7,
-              "projected": 43.11
+              "points": 132.3,
+              "projected": 43.09
             },
             {
               "name": "Travis Etienne Jr.",
               "position": "RB",
               "pro_team": "NO",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 73.6,
@@ -966,7 +966,7 @@
               "position": "RB",
               "pro_team": "SEA",
               "slot": "RB",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "TRADE",
               "points": 72.8,
               "projected": 68.19
@@ -999,7 +999,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 117.2,
-              "projected": 38.24
+              "projected": 39.64
             },
             {
               "name": "David Montgomery",
@@ -1018,7 +1018,7 @@
               "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 156.88,
+              "points": 179.32,
               "projected": 55.91
             },
             {
@@ -1102,7 +1102,7 @@
               "position": "RB",
               "pro_team": "TEN",
               "slot": "RB",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 185.6,
               "projected": 69.13
@@ -1136,16 +1136,6 @@
               "acquisition": "DRAFT",
               "points": 108.7,
               "projected": 35.66
-            },
-            {
-              "name": "Patriots D/ST",
-              "position": "D/ST",
-              "pro_team": "NE",
-              "slot": "D/ST",
-              "injury_status": "NORMAL",
-              "acquisition": "DRAFT",
-              "points": 67.0,
-              "projected": 19.1
             },
             {
               "name": "C.J. Stroud",
@@ -1206,6 +1196,16 @@
               "acquisition": "ADD",
               "points": 117.0,
               "projected": 37.35
+            },
+            {
+              "name": "Chiefs D/ST",
+              "position": "D/ST",
+              "pro_team": "KC",
+              "slot": "D/ST",
+              "injury_status": "NORMAL",
+              "acquisition": "ADD",
+              "points": 90.0,
+              "projected": 31.54
             }
           ]
         },
@@ -1231,7 +1231,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 209.5,
-              "projected": 62.31
+              "projected": 61.84
             },
             {
               "name": "Kenneth Walker III",
@@ -1278,7 +1278,7 @@
               "position": "WR",
               "pro_team": "JAX",
               "slot": "WR",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 134.1,
               "projected": 52.98
@@ -1427,7 +1427,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 295.04,
-              "projected": 87.1
+              "projected": 87.11
             },
             {
               "name": "Colston Loveland",
@@ -1497,7 +1497,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 119.1,
-              "projected": 38.24
+              "projected": 38.25
             },
             {
               "name": "Ka'imi Fairbairn",
@@ -1517,7 +1517,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 245.12,
-              "projected": 68.2
+              "projected": 68.19
             },
             {
               "name": "Seahawks D/ST",
@@ -1527,7 +1527,7 @@
               "injury_status": "NORMAL",
               "acquisition": "DRAFT",
               "points": 122.0,
-              "projected": 32.09
+              "projected": 31.97
             },
             {
               "name": "Keenan Allen",
@@ -1536,7 +1536,7 @@
               "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 101.1,
+              "points": 103.4,
               "projected": 24.01
             },
             {
@@ -1573,7 +1573,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 210.5,
-              "projected": 59.62
+              "projected": 59.61
             },
             {
               "name": "Derrick Henry",
@@ -1633,7 +1633,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 117.2,
-              "projected": 41.34
+              "projected": 41.43
             },
             {
               "name": "Cam Little",
@@ -1652,7 +1652,7 @@
               "slot": "D/ST",
               "injury_status": "NORMAL",
               "acquisition": "ADD",
-              "points": 115.0,
+              "points": 123.0,
               "projected": 33.19
             },
             {
@@ -1710,7 +1710,7 @@
               "position": "RB",
               "pro_team": "CIN",
               "slot": "BE",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "ADD",
               "points": 79.2,
               "projected": 31.22
@@ -1759,7 +1759,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 86.8,
-              "projected": 31.45
+              "projected": 31.44
             },
             {
               "name": "Tetairoa McMillan",
@@ -1769,14 +1769,14 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 168.8,
-              "projected": 47.42
+              "projected": 47.53
             },
             {
               "name": "Bucky Irving",
               "position": "RB",
               "pro_team": "TB",
               "slot": "RB",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "acquisition": "DRAFT",
               "points": 221.4,
               "projected": 55.06
@@ -1809,7 +1809,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 283.0,
-              "projected": 76.6
+              "projected": 76.63
             },
             {
               "name": "Brock Purdy",
@@ -1818,7 +1818,7 @@
               "slot": "QB",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 273.96,
+              "points": 296.54,
               "projected": 90.01
             },
             {
@@ -1848,8 +1848,8 @@
               "slot": "RB/WR/TE",
               "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
-              "points": 108.1,
-              "projected": 48.26
+              "points": 115.6,
+              "projected": 48.25
             },
             {
               "name": "Tank Dell",
@@ -1992,10 +1992,10 @@
               "position": "TE",
               "pro_team": "PHI",
               "slot": "BE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "acquisition": "DRAFT",
               "points": 64.2,
-              "projected": 22.1
+              "projected": 16.99
             },
             {
               "name": "Jordan Mason",
@@ -2015,7 +2015,7 @@
               "injury_status": "QUESTIONABLE",
               "acquisition": "ADD",
               "points": 93.4,
-              "projected": 37.02
+              "projected": 27.65
             },
             {
               "name": "Brenton Strange",
@@ -3032,7 +3032,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 209.5,
-              "projected": 62.31
+              "projected": 61.84
             },
             {
               "name": "Nico Collins",
@@ -3069,7 +3069,7 @@
               "position": "RB",
               "pro_team": "TEN",
               "slot": "RB",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 185.6,
               "projected": 69.13
@@ -3089,7 +3089,7 @@
               "position": "QB",
               "pro_team": "JAX",
               "slot": "BE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "acquisition": "DRAFT",
               "points": 220.88,
               "projected": 71.87
@@ -3102,7 +3102,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 245.12,
-              "projected": 68.2
+              "projected": 68.19
             },
             {
               "name": "Jordyn Tyson",
@@ -3152,7 +3152,7 @@
               "injury_status": "QUESTIONABLE",
               "acquisition": "ADD",
               "points": 43.3,
-              "projected": 9.97
+              "projected": 7.76
             },
             {
               "name": "Cade Otton",
@@ -3207,18 +3207,18 @@
               "slot": "RB",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 125.7,
-              "projected": 43.11
+              "points": 132.3,
+              "projected": 43.09
             },
             {
               "name": "Patrick Mahomes",
               "position": "QB",
               "pro_team": "KC",
               "slot": "QB",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 236.64,
-              "projected": 73.93
+              "projected": 73.92
             },
             {
               "name": "Ladd McConkey",
@@ -3227,8 +3227,8 @@
               "slot": "WR",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 95.3,
-              "projected": 40.87
+              "points": 98.1,
+              "projected": 40.71
             },
             {
               "name": "Jameson Williams",
@@ -3238,7 +3238,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 158.4,
-              "projected": 43.96
+              "projected": 43.95
             },
             {
               "name": "Brandon Aubrey",
@@ -3257,7 +3257,7 @@
               "slot": "TE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 157.9,
+              "points": 169.7,
               "projected": 46.45
             },
             {
@@ -3308,7 +3308,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 117.2,
-              "projected": 41.34
+              "projected": 41.43
             },
             {
               "name": "Justin Fields",
@@ -3371,7 +3371,7 @@
               "position": "RB",
               "pro_team": "LAR",
               "slot": "RB",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 165.3,
               "projected": 39.37
@@ -3403,7 +3403,7 @@
               "slot": "WR",
               "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
-              "points": 110.0,
+              "points": 123.1,
               "projected": 47.97
             },
             {
@@ -3441,7 +3441,7 @@
               "position": "WR",
               "pro_team": "MIA",
               "slot": "BE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 90.0,
               "projected": 36.63
@@ -3529,14 +3529,14 @@
               "slot": "RB",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 257.2,
+              "points": 281.9,
               "projected": 76.48
             },
             {
               "name": "Derrick Henry",
               "position": "RB",
               "pro_team": "BAL",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 187.58,
@@ -3570,14 +3570,14 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 111.0,
-              "projected": 44.56
+              "projected": 44.58
             },
             {
               "name": "Joe Burrow",
               "position": "QB",
               "pro_team": "CIN",
               "slot": "BE",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 296.26,
               "projected": 82.53
@@ -3597,10 +3597,10 @@
               "position": "TE",
               "pro_team": "PHI",
               "slot": "BE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "acquisition": "DRAFT",
               "points": 64.2,
-              "projected": 22.1
+              "projected": 16.99
             },
             {
               "name": "Brock Purdy",
@@ -3609,7 +3609,7 @@
               "slot": "QB",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 273.96,
+              "points": 296.54,
               "projected": 90.01
             },
             {
@@ -3619,7 +3619,7 @@
               "slot": "K",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 89.0,
+              "points": 94.0,
               "projected": 32.55
             },
             {
@@ -3629,8 +3629,8 @@
               "slot": "WR",
               "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
-              "points": 108.1,
-              "projected": 48.26
+              "points": 115.6,
+              "projected": 48.25
             },
             {
               "name": "Hunter Henry",
@@ -3646,7 +3646,7 @@
               "name": "T.J. Hockenson",
               "position": "TE",
               "pro_team": "MIN",
-              "slot": "RB/WR/TE",
+              "slot": "BE",
               "injury_status": "QUESTIONABLE",
               "acquisition": "ADD",
               "points": 108.7,
@@ -3696,7 +3696,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 98.3,
-              "projected": 38.45
+              "projected": 38.51
             },
             {
               "name": "Garrett Wilson",
@@ -3716,7 +3716,7 @@
               "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 112.7,
-              "projected": 50.62
+              "projected": 37.43
             },
             {
               "name": "Tyler Warren",
@@ -3763,7 +3763,7 @@
               "position": "RB",
               "pro_team": "SEA",
               "slot": "RB",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 72.8,
               "projected": 68.19
@@ -3776,7 +3776,7 @@
               "injury_status": "NORMAL",
               "acquisition": "DRAFT",
               "points": 122.0,
-              "projected": 32.09
+              "projected": 31.97
             },
             {
               "name": "Bryce Young",
@@ -3868,7 +3868,7 @@
               "name": "Ashton Jeanty",
               "position": "RB",
               "pro_team": "LV",
-              "slot": "RB",
+              "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 174.9,
@@ -3878,7 +3878,7 @@
               "name": "Javonte Williams",
               "position": "RB",
               "pro_team": "DAL",
-              "slot": "BE",
+              "slot": "RB",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 215.3,
@@ -3893,16 +3893,6 @@
               "acquisition": "DRAFT",
               "points": 87.0,
               "projected": 20.14
-            },
-            {
-              "name": "Drake Maye",
-              "position": "QB",
-              "pro_team": "NE",
-              "slot": "BE",
-              "injury_status": "OUT",
-              "acquisition": "DRAFT",
-              "points": 182.2,
-              "projected": 0.0
             },
             {
               "name": "Carnell Tate",
@@ -3922,7 +3912,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 283.0,
-              "projected": 76.6
+              "projected": 76.63
             },
             {
               "name": "Matthew Golden",
@@ -3971,7 +3961,7 @@
               "slot": "D/ST",
               "injury_status": "NORMAL",
               "acquisition": "ADD",
-              "points": 115.0,
+              "points": 123.0,
               "projected": 33.19
             },
             {
@@ -3992,7 +3982,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 58.4,
-              "projected": 28.2
+              "projected": 30.99
             },
             {
               "name": "Jake Bates",
@@ -4013,6 +4003,16 @@
               "acquisition": "ADD",
               "points": 37.2,
               "projected": 22.13
+            },
+            {
+              "name": "Anthony Richardson Sr.",
+              "position": "QB",
+              "pro_team": "IND",
+              "slot": "BE",
+              "injury_status": "ACTIVE",
+              "acquisition": "ADD",
+              "points": 44.34,
+              "projected": 63.17
             }
           ]
         },
@@ -4038,7 +4038,7 @@
               "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 325.4,
-              "projected": 90.0
+              "projected": 89.96
             },
             {
               "name": "Jeremiyah Love",
@@ -4214,7 +4214,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 210.5,
-              "projected": 59.62
+              "projected": 59.61
             },
             {
               "name": "Chase Brown",
@@ -4234,7 +4234,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 86.8,
-              "projected": 31.45
+              "projected": 31.44
             },
             {
               "name": "Cam Skattebo",
@@ -4274,7 +4274,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 105.9,
-              "projected": 32.62
+              "projected": 32.6
             },
             {
               "name": "Rico Dowdle",
@@ -4304,7 +4304,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 117.2,
-              "projected": 38.24
+              "projected": 39.64
             },
             {
               "name": "Fernando Mendoza",
@@ -4321,7 +4321,7 @@
               "position": "WR",
               "pro_team": "NYJ",
               "slot": "BE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 72.5,
               "projected": 32.21
@@ -4343,8 +4343,8 @@
               "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 43.9,
-              "projected": 9.8
+              "points": 45.3,
+              "projected": 9.76
             },
             {
               "name": "Browns D/ST",
@@ -4400,7 +4400,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 295.04,
-              "projected": 87.1
+              "projected": 87.11
             },
             {
               "name": "Breece Hall",
@@ -4420,7 +4420,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 168.8,
-              "projected": 47.42
+              "projected": 47.53
             },
             {
               "name": "Bhayshul Tuten",
@@ -4450,7 +4450,7 @@
               "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 126.4,
-              "projected": 36.71
+              "projected": 38.16
             },
             {
               "name": "Jonathon Brooks",
@@ -4460,7 +4460,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 24.0,
-              "projected": 19.27
+              "projected": 19.28
             },
             {
               "name": "Ka'imi Fairbairn",
@@ -4490,7 +4490,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 96.9,
-              "projected": 25.45
+              "projected": 25.46
             },
             {
               "name": "Harrison Butker",
@@ -4530,7 +4530,7 @@
               "injury_status": "NORMAL",
               "acquisition": "ADD",
               "points": 108.0,
-              "projected": 24.01
+              "projected": 23.96
             }
           ]
         },
@@ -4576,13 +4576,13 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 114.1,
-              "projected": 48.75
+              "projected": 49.47
             },
             {
               "name": "D'Andre Swift",
               "position": "RB",
               "pro_team": "CHI",
-              "slot": "RB",
+              "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 181.9,
@@ -4636,7 +4636,7 @@
               "injury_status": "QUESTIONABLE",
               "acquisition": "ADD",
               "points": 93.4,
-              "projected": 37.02
+              "projected": 27.65
             },
             {
               "name": "Texans D/ST",
@@ -4653,7 +4653,7 @@
               "position": "WR",
               "pro_team": "LAR",
               "slot": "BE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 58.2,
               "projected": 25.19
@@ -4665,7 +4665,7 @@
               "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 101.1,
+              "points": 103.4,
               "projected": 24.01
             },
             {
@@ -4676,23 +4676,23 @@
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 60.32,
-              "projected": 64.34
+              "projected": 64.4
             },
             {
               "name": "Pat Bryant",
               "position": "WR",
               "pro_team": "DEN",
-              "slot": "BE",
+              "slot": "RB/WR/TE",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 95.3,
-              "projected": 36.34
+              "projected": 36.33
             },
             {
               "name": "Sean Tucker",
               "position": "RB",
               "pro_team": "TB",
-              "slot": "RB/WR/TE",
+              "slot": "RB",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
               "points": 23.8,
@@ -4749,7 +4749,7 @@
               "position": "RB",
               "pro_team": "TB",
               "slot": "BE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "OUT",
               "acquisition": "DRAFT",
               "points": 221.4,
               "projected": 55.06
@@ -4769,7 +4769,7 @@
               "position": "WR",
               "pro_team": "JAX",
               "slot": "RB/WR/TE",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 134.1,
               "projected": 52.98
@@ -4841,7 +4841,7 @@
               "slot": "RB",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 68.5,
+              "points": 77.6,
               "projected": 22.44
             },
             {
@@ -4918,7 +4918,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 174.5,
-              "projected": 51.09
+              "projected": 51.1
             },
             {
               "name": "Colston Loveland",
@@ -4945,7 +4945,7 @@
               "position": "RB",
               "pro_team": "NE",
               "slot": "RB",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
               "points": 160.8,
               "projected": 55.15
@@ -4998,7 +4998,7 @@
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 119.1,
-              "projected": 38.24
+              "projected": 38.25
             },
             {
               "name": "Jason Myers",
