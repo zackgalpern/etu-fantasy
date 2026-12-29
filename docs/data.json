@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T21:58:39.693278+00:00",
+  "updated": "2026-12-29T11:55:33.502424+00:00",
   "season": 2026,
   "super_bowl": {
     "scheduled": false,
@@ -98,7 +98,7 @@
               "slot": "TE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 109.7,
+              "points": 113.7,
               "projected": 15.56
             },
             {
@@ -188,7 +188,7 @@
               "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 43.3,
+              "points": 47.5,
               "projected": 4.25
             }
           ]
@@ -212,9 +212,9 @@
               "position": "RB",
               "pro_team": "DET",
               "slot": "RB/WR/TE",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
-              "points": 354.1,
+              "points": 376.5,
               "projected": 45.23
             },
             {
@@ -390,7 +390,7 @@
               "slot": "RB",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 126.1,
+              "points": 129.4,
               "projected": 22.53
             },
             {
@@ -410,7 +410,7 @@
               "slot": "WR",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 169.2,
+              "points": 182.2,
               "projected": 21.53
             },
             {
@@ -510,7 +510,7 @@
               "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 81.9,
+              "points": 83.3,
               "projected": 13.42
             },
             {
@@ -1028,7 +1028,7 @@
               "slot": "K",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 129.0,
+              "points": 133.0,
               "projected": 18.13
             },
             {
@@ -1250,7 +1250,7 @@
               "slot": "RB/WR/TE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 165.1,
+              "points": 170.2,
               "projected": 25.33
             },
             {
@@ -1380,7 +1380,7 @@
               "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 50.6,
+              "points": 51.6,
               "projected": 0.0
             }
           ]
@@ -1516,7 +1516,7 @@
               "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 251.7,
+              "points": 264.7,
               "projected": 32.63
             },
             {
@@ -1570,9 +1570,9 @@
               "position": "WR",
               "pro_team": "DET",
               "slot": "WR",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 215.4,
+              "points": 228.3,
               "projected": 29.35
             },
             {
@@ -1710,7 +1710,7 @@
               "position": "RB",
               "pro_team": "CIN",
               "slot": "BE",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "ADD",
               "points": 111.9,
               "projected": 16.13
@@ -1828,7 +1828,7 @@
               "slot": "TE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 170.8,
+              "points": 189.9,
               "projected": 23.59
             },
             {
@@ -1922,7 +1922,7 @@
               "position": "RB",
               "pro_team": "CIN",
               "slot": "RB",
-              "injury_status": "OUT",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 153.2,
               "projected": 22.59
@@ -2064,7 +2064,7 @@
               "slot": "D/ST",
               "injury_status": "NORMAL",
               "acquisition": "ADD",
-              "points": 90.0,
+              "points": 97.0,
               "projected": 11.9
             }
           ]
@@ -3006,61 +3006,61 @@
             "home": "The Ghosts of CCI",
             "home_id": 1,
             "home_owner": "Zack Galpern",
-            "home_score": 0.0,
+            "home_score": 94.64,
             "away": "Andrew Athletes",
             "away_id": 3,
             "away_owner": "Andrew York",
-            "away_score": 0.0
+            "away_score": 86.08
           },
           {
             "home": "J's Finest Team",
             "home_id": 2,
             "home_owner": "J B",
-            "home_score": 0.0,
+            "home_score": 113.78,
             "away": "Oliver's Ominous Team",
             "away_id": 11,
             "away_owner": "Oliver Faa",
-            "away_score": 0.0
+            "away_score": 122.94
           },
           {
             "home": "Tuafinity and Bijan",
             "home_id": 4,
             "home_owner": "Nathaniel Stoffle",
-            "home_score": 0.0,
+            "home_score": 67.88,
             "away": "Logan's Loud Team",
             "away_id": 8,
             "away_owner": "Logan Starr",
-            "away_score": 0.0
+            "away_score": 93.44
           },
           {
             "home": "Better than Oliver's Team",
             "home_id": 5,
             "home_owner": "Justin Janawitz",
-            "home_score": 0.0,
+            "home_score": 51.98,
             "away": "Suraj's Smart Team",
             "away_id": 12,
             "away_owner": "Suraj Edara",
-            "away_score": 0.0
+            "away_score": 72.2
           },
           {
             "home": "Matthew's Marvelous Team",
             "home_id": 6,
             "home_owner": "Matthew Sharp",
-            "home_score": 0.0,
+            "home_score": 81.22,
             "away": "Flavia Futbol (not soccer)",
             "away_id": 9,
             "away_owner": "flavia Perez",
-            "away_score": 0.0
+            "away_score": 89.74
           },
           {
             "home": "301's Finest",
             "home_id": 7,
             "home_owner": "Victor Barkley",
-            "home_score": 0.0,
+            "home_score": 123.82,
             "away": "Zack's Decent Team",
             "away_id": 10,
             "away_owner": "Zack Bal",
-            "away_score": 0.0
+            "away_score": 81.56
           }
         ]
       }
@@ -3163,7 +3163,7 @@
               "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 251.7,
+              "points": 264.7,
               "projected": 32.63
             },
             {
@@ -3213,7 +3213,7 @@
               "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 43.3,
+              "points": 47.5,
               "projected": 4.25
             },
             {
@@ -3299,7 +3299,7 @@
               "slot": "WR",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 169.2,
+              "points": 182.2,
               "projected": 21.53
             },
             {
@@ -3611,7 +3611,7 @@
               "slot": "WR",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 165.1,
+              "points": 170.2,
               "projected": 25.33
             },
             {
@@ -3897,7 +3897,7 @@
               "slot": "BE",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 81.9,
+              "points": 83.3,
               "projected": 13.42
             },
             {
@@ -4063,7 +4063,7 @@
               "slot": "K",
               "injury_status": "ACTIVE",
               "acquisition": "ADD",
-              "points": 129.0,
+              "points": 133.0,
               "projected": 18.13
             },
             {
@@ -4107,9 +4107,9 @@
               "position": "RB",
               "pro_team": "DET",
               "slot": "RB",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "DRAFT",
-              "points": 354.1,
+              "points": 376.5,
               "projected": 45.23
             },
             {
@@ -4283,9 +4283,9 @@
               "position": "WR",
               "pro_team": "DET",
               "slot": "WR",
-              "injury_status": "QUESTIONABLE",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 215.4,
+              "points": 228.3,
               "projected": 29.35
             },
             {
@@ -4293,7 +4293,7 @@
               "position": "RB",
               "pro_team": "CIN",
               "slot": "RB",
-              "injury_status": "OUT",
+              "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
               "points": 153.2,
               "projected": 22.59
@@ -4315,7 +4315,7 @@
               "slot": "RB",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 126.1,
+              "points": 129.4,
               "projected": 22.53
             },
             {
@@ -4345,7 +4345,7 @@
               "slot": "TE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 109.7,
+              "points": 113.7,
               "projected": 15.56
             },
             {
@@ -4579,7 +4579,7 @@
               "position": "RB",
               "pro_team": "CIN",
               "slot": "BE",
-              "injury_status": "ACTIVE",
+              "injury_status": "QUESTIONABLE",
               "acquisition": "ADD",
               "points": 111.9,
               "projected": 16.13
@@ -4677,7 +4677,7 @@
               "slot": "TE",
               "injury_status": "ACTIVE",
               "acquisition": "DRAFT",
-              "points": 170.8,
+              "points": 189.9,
               "projected": 23.59
             },
             {
@@ -4931,7 +4931,7 @@
               "position": "K",
               "pro_team": "NYG",
               "slot": "K",
-              "injury_status": "ACTIVE",
+              "injury_status": "OUT",
               "acquisition": "ADD",
               "points": 109.0,
               "projected": 0.0
@@ -6051,61 +6051,61 @@
             "home": "T-Law and Order",
             "home_id": 1,
             "home_owner": "Derrick Adams",
-            "home_score": 0.0,
+            "home_score": 77.64,
             "away": "Hannah Amontana",
             "away_id": 8,
             "away_owner": "Elizabeth Hugenberg",
-            "away_score": 0.0
+            "away_score": 65.04
           },
           {
             "home": "Jacob's Greatest Team",
             "home_id": 2,
             "home_owner": "J T",
-            "home_score": 0.0,
+            "home_score": 71.04,
             "away": "DOS Team",
             "away_id": 12,
             "away_owner": "Danielle Sanghani",
-            "away_score": 0.0
+            "away_score": 49.5
           },
           {
             "home": "Honey I Shrunk the TreVeyon's",
             "home_id": 3,
             "home_owner": "Grant Esler",
-            "home_score": 0.0,
+            "home_score": 52.7,
             "away": "Chasing Greatness",
             "away_id": 6,
             "away_owner": "Chad Hudak",
-            "away_score": 0.0
+            "away_score": 80.16
           },
           {
             "home": "Blue Mountain State",
             "home_id": 4,
             "home_owner": "Ashvij Hosdurg",
-            "home_score": 0.0,
+            "home_score": 66.58,
             "away": "We're Allen This Together",
             "away_id": 9,
             "away_owner": "Chris Kastritis",
-            "away_score": 0.0
+            "away_score": 128.14
           },
           {
             "home": "Jason's Scary Team",
             "home_id": 5,
             "home_owner": "Jason Serwitz",
-            "home_score": 0.0,
+            "home_score": 85.48,
             "away": "Bijan and the Eastside Boys",
             "away_id": 11,
             "away_owner": "Jared Alexander",
-            "away_score": 0.0
+            "away_score": 36.6
           },
           {
             "home": "Baby Back Gibbs",
             "home_id": 7,
             "home_owner": "Ansley Maye",
-            "home_score": 0.0,
+            "home_score": 104.22,
             "away": "Korn's Confident Contenders",
             "away_id": 10,
             "away_owner": "Jamie Kornheiser",
-            "away_score": 0.0
+            "away_score": 137.36
           }
         ]
       }
